@@ -1,6 +1,5 @@
 """Run-aware modelling and evaluation."""
 from __future__ import annotations
-import numpy as np
 import pandas as pd
 from sklearn.ensemble import IsolationForest, RandomForestClassifier
 from sklearn.metrics import classification_report, confusion_matrix, f1_score
